@@ -18,6 +18,7 @@ for num in input_data:
 # Getting top 3 numbers, sorting and getting top 3 (might?) be faster but idk lets see
 # Sort() complextity (n log n) so steps = 1993 * log(1993)  = 21845
 # 3 max() complexity (n) steps = 3 * 1993 = 5979
+# In practice, sort() uses C and max() uses python itself, so max() and min() are really damn slow
 max1 = max(frequency_map,key=frequency_map.get)
 frequency_map.pop(max1,None)
 max2 = max(frequency_map,key=frequency_map.get)
